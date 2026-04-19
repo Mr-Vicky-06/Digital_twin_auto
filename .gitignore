@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Logs and Data
+logs/
+data/
+tensorboard/
+*.log
+
+# CARLA / Specific
+*.egg
+*.whl
+models/*.zip
+models/*.model
+models/*.pth
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

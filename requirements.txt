@@ -1,0 +1,8 @@
+# Install CARLA 0.9.12 manually from CARLA/PythonAPI/carla/dist wheel matching your Python version
+# Example: pip install path/to/carla-0.9.12-py3.x-win-amd64.whl
+torch
+stable-baselines3
+gym
+numpy
+opencv-python
+tensorboard

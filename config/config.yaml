@@ -1,0 +1,40 @@
+# CARLA Server configuration
+carla:
+  host: "127.0.0.1"
+  port: 2000
+  timeout: 10.0
+  world_map: "Town04"
+
+# RL Model configuration (PPO)
+ppo:
+  learning_rate: 3.0e-4
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+
+training:
+  total_timesteps: 500000
+  save_freq: 10000
+  log_dir: "./logs/"
+  model_dir: "./models/"
+
+# Reward weights
+reward:
+  forward_progress: 1.0
+  collision_penalty: -100.0
+  lane_deviation_penalty: -5.0
+  off_road_penalty: -10.0
+
+# Evaluation / Fixed Route configuration
+evaluation:
+  use_fixed_route: true
+  start:
+    x: 393.1
+    y: -228.1
+    z: 2.0
+    yaw: 90.6
+  goal:
+    x: -515.2
+    y: 241.0
+    z: 2.0
